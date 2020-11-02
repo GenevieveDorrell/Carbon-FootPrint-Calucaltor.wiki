@@ -1,5 +1,5 @@
 Student Carbon Footprint Calculator
-By Genevieve Dorrell, Warren Elwood, Jacob Evarts
+> By Genevieve Dorrell, Warren Elwood, Jacob Evarts
 
 Concept:
 A web page that calculates the users Carbon footprint. 
