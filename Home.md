@@ -1,1 +1,1 @@
-Welcome to the Carbon-FootPrint-Calucaltor wiki!
+Welcome to the Student Carbon FootPrint Calucaltor wiki!
