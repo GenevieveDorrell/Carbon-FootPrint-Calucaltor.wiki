@@ -1,5 +1,5 @@
 Student Carbon Footprint Calculator
-> By Genevieve Dorrell, Warren Elwood, Jacob Evarts
+> By Genevieve Dorrell, Jacob Evarts
 
 Concept:
 A web page that calculates the users Carbon footprint. 
@@ -17,13 +17,12 @@ File to parse data input via user file as an alternative to an online ‘quiz’
 
 Schedule:
 By Friday, October 30, have web interface with users and login - Genevieve
-Research some carbon emission calculations and have a formula for basic estimation for the categories of food, travel, and home energy use. Implement in a logic file to efficiently compute a result that is meaningful to the user - Jacob and Warren
+Research some carbon emission calculations and have a formula for basic estimation for the categories of food, travel, and home energy use. Implement in a logic file to efficiently compute a result that is meaningful to the user - Jacob
 Next week everyone researches more specific methods of carbon emission estimation and debugs.
 
 Roles:
 Genevieve: Git Repo, build master
-Warren: Documentation
-Jacob: Scheduling, architect
+Jacob: Scheduling, architect, documentation
 
 Questions:
 The breadth of factors we should take into account
