@@ -1,3 +1,6 @@
+Student Carbon Footprint Calculator
+> By Genevieve Dorrell, Jacob Evarts
+
 # Week 4 
 * Modernize website design and incorporate final backend files. - Genevieve
 * Finish backend files, incorporating more aspects of consumer carbon production (clothing purchases) into the calculation. Look into Heroku. - Jacob
